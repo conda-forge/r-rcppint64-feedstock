@@ -47,6 +47,8 @@ test:
     - {{ compiler('cxx') }}            # [not win]
     - {{ compiler('m2w64_cxx') }}      # [win]
     - {{ posix }}make
+    - {{ posix }}sed                   # [win]
+    - {{ posix }}coreutils             # [win]
     - r-bit64
     - r-nanotime
     - r-tinytest
